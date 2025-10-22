@@ -6,7 +6,7 @@ Sentiment Analyzer is a Python-based tool that uses Hugging Face’s Transformer
 - Hugging Face Transformers
 - Pre-trained DistilBERT model
 
-#Features:
+# Features:
 - Real-time sentiment prediction via command-line interface
 - Displays sentiment label and confidence score
 - Beginner-friendly structure for easy understanding
